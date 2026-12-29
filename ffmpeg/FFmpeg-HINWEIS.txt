@@ -1,0 +1,17 @@
+FFmpeg in Lippentakt
+
+Lippentakt nutzt FFmpeg (https://ffmpeg.org) zum Abspielen der Videos. ffmpeg.exe und ffprobe.exe
+sind eigenständige Programme und stehen unter der LGPL 2.1 oder neuer, siehe COPYING.LGPLv2.1.txt.
+FFmpeg gehört den FFmpeg-Entwicklern, nicht no0bz production.
+
+Version:    9.0.2, unverändert, ohne GPL- und Nonfree-Teile und ohne Zusatzbibliotheken
+Gebaut mit: w64devkit 2.12.1 (GCC 16.2.0) und NASM 3.01, Skript: build-ffmpeg.sh
+Quellcode:  Lippentakt-v<Version>-ffmpeg-quellcode.zip, beim selben Release wie das Programm:
+            https://github.com/DasBrunzel/lippentakt/releases
+            Original: https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz
+            SHA-256: 8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e
+
+Du darfst beide Dateien durch eine eigene FFmpeg-Version ersetzen. Lippentakt nimmt zuerst die
+Dateien neben dem Programm, sonst ein installiertes FFmpeg.
+
+Die Laufzeitbibliothek von MinGW-w64 ist mit eingebaut, siehe COPYING.MinGW-w64-runtime.txt.

@@ -86,8 +86,8 @@ struct Start {
 impl Start {
     fn oeffnen(&mut self, pfad: &Path) -> Option<App> {
         if !player::ffmpeg_da() {
-            self.fehler = "ffmpeg fehlt. Bitte installieren oder ffmpeg.exe und ffprobe.exe\n\
-                           neben das Programm legen."
+            self.fehler = "ffmpeg.exe und ffprobe.exe fehlen. Bitte das ganze ZIP entpacken\n\
+                           und Lippentakt aus dem entpackten Ordner starten."
                 .into();
             return None;
         }

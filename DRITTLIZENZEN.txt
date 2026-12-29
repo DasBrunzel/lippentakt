@@ -220,7 +220,7 @@ Die eingebetteten Schriften von egui (epaint_default_fonts) stehen unter OFL-1.1
 Die Lizenztexte der Schriften stehen am Ende.
 Bibliotheken ohne eigene Lizenzdatei werden unter Apache-2.0 genutzt (clipboard-win: BSL-1.0),
 der jeweilige Text ist unten enthalten.
-ffmpeg wird nicht mitgeliefert und muss getrennt installiert sein.
+FFmpeg liegt als eigenes Programm bei (LGPL 2.1 oder neuer), siehe Ordner ffmpeg.
 
 ==============================================================================
 adler2 2.0.1

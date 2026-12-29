@@ -17,9 +17,8 @@ Einfaches Windows-Tool für Synchronaufnahmen: Führung ansehen, einsprechen, an
 
 ## Loslegen
 
-1. ZIP unter **Releases** herunterladen und entpacken.
-2. [ffmpeg](https://ffmpeg.org/download.html) installieren, oder `ffmpeg.exe` und `ffprobe.exe` neben `Lippentakt.exe` legen.
-3. `Lippentakt.exe` starten und den Projektordner wählen.
+1. `Lippentakt-v…-windows-x64.zip` unter **Releases** herunterladen und ganz entpacken. ffmpeg ist schon dabei.
+2. `Lippentakt.exe` starten und den Projektordner wählen.
 
 Das Programm ist nicht signiert. Windows kann deshalb beim ersten Start eine Warnung zeigen.
 
@@ -62,11 +61,15 @@ Mit [Rust](https://rustup.rs) (entwickelt mit 1.99) unter Windows:
 cargo build --release
 ```
 
-`release.ps1` baut das ZIP zum Weitergeben.
+Zum Starten müssen `ffmpeg.exe` und `ffprobe.exe` neben der EXE liegen oder installiert sein.
+
+`release.ps1` baut das ZIP zum Weitergeben. Dafür müssen `ffmpeg.exe`, `ffprobe.exe` und das Quellpaket in `ffmpeg/bin` liegen.
 
 ## Lizenzen
 
-Lippentakt steht unter der [MIT-Lizenz](LICENSE). Die Lizenzen der verwendeten Bibliotheken stehen in [DRITTLIZENZEN.txt](DRITTLIZENZEN.txt). ffmpeg wird nicht mitgeliefert.
+Lippentakt steht unter der [MIT-Lizenz](LICENSE). Die Lizenzen der verwendeten Bibliotheken stehen in [DRITTLIZENZEN.txt](DRITTLIZENZEN.txt). 
+
+Diese Software nutzt [FFmpeg](https://ffmpeg.org) unter der [LGPL 2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html). Der passende Quellcode liegt bei jedem Release, die Bauanleitung im Ordner [ffmpeg](ffmpeg/FFmpeg-HINWEIS.txt).
 
 ---
 

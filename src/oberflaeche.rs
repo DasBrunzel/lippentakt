@@ -187,6 +187,7 @@ impl App {
                     }
                     ui.separator();
                     ui.label(RichText::new(format!("{NAME} {VERSION} · {HERSTELLER}")).color(GRAU));
+                    ui.label(RichText::new("Nutzt FFmpeg (ffmpeg.org) unter der LGPL 2.1").small().color(GRAU));
                 });
             });
         });
